@@ -8,6 +8,9 @@ import os
 
 JOKE = "My phone has 5G, 12GB of RAM, and still takes three seconds to open the camera — fast enough to miss every moment that matters."
 
+# The entry must be exactly one line.
+assert "\n" not in JOKE, "JOKE must be a single line"
+
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
